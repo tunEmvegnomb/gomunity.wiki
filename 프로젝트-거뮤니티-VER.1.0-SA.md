@@ -54,7 +54,8 @@ HTML
 
 # 🎨목업
 
-[https://www.figma.com/file/6hnKHbg1pDqLxVf7H22NNJ/Gomunity?node-id=0%3A1](https://www.figma.com/file/6hnKHbg1pDqLxVf7H22NNJ/Gomunity?node-id=0%3A1)
+###[FIGMA WIREFRAME](https://www.figma.com/file/6hnKHbg1pDqLxVf7H22NNJ/Gomunity?node-id=0%3A1)
+###[KAKAO OVEN](https://ovenapp.io/project/gbGuGyXk9aHQ3MTM5jqh8WbiUmlOO6PD#uj8DU)
 
 
 # 🙌그라운드 룰
@@ -131,7 +132,7 @@ HTML
 
 # 💾ERD
 
-### [[VER.1.0-Entity-Relation-Diagram](https://www.notion.so/VER-1-0-Entity-Relation-Diagram-144efd02382649618362fda4f33d9053)
+### [VER.1.0-Entity-Relation-Diagram](https://www.notion.so/VER-1-0-Entity-Relation-Diagram-144efd02382649618362fda4f33d9053)
 
 ## ☝ 앱구조
 
@@ -163,7 +164,7 @@ HTML
 
 전원이 백엔드 프론트엔드를 함께함!
 
-- 회원가입, 로그인에 대한 이해도가 전반적으로 부족함 (엄마 나 또 같이해 ㅠ )
+- 회원가입, 로그인에 대한 이해도가 전반적으로 부족함
 - ERD 설계가 원만하지 않음
 - 프론트엔드에 대한 적용지식 부족
 
