@@ -56,7 +56,6 @@ HTML
 
 [https://www.figma.com/file/6hnKHbg1pDqLxVf7H22NNJ/Gomunity?node-id=0%3A1](https://www.figma.com/file/6hnKHbg1pDqLxVf7H22NNJ/Gomunity?node-id=0%3A1)
 
-![Gomunity – Figma - Chrome 2022-07-07 오후 9_21_15.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/8de44da7-c7bd-448f-942b-bbd7f3cf10ea/Gomunity__Figma_-_Chrome_2022-07-07_오후_9_21_15.png)
 
 # 🙌그라운드 룰
 
@@ -64,20 +63,12 @@ HTML
 
 ### 기술스택
 
-1. Frontend
-    - HTML
-    - CSS
-    - Javascript
-2. Backend
+
+1. Backend
     - Django
     - DRF(Django Rest Framework)
-3. Database
-    - AWS EC2
-    - AWS S3
-    - AWS IAM
-    - AWS Cloudfront
-    - Docker
-4. 기타
+
+2. 기타
     - Visual Studio Code
     
 
