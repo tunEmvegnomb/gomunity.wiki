@@ -131,7 +131,7 @@ HTML
 
 # 💾ERD
 
-## [[VER.1.0-Entity-Relation-Diagram](https://www.notion.so/VER-1-0-Entity-Relation-Diagram-144efd02382649618362fda4f33d9053)](https://www.notion.so/VER-1-0-Entity-Relation-Diagram-144efd02382649618362fda4f33d9053)
+### [[VER.1.0-Entity-Relation-Diagram](https://www.notion.so/VER-1-0-Entity-Relation-Diagram-144efd02382649618362fda4f33d9053)
 
 ## ☝ 앱구조
 
@@ -168,4 +168,4 @@ HTML
 - 프론트엔드에 대한 적용지식 부족
 
 # 📜API 개발명세
-https://documenter.getpostman.com/view/19965228/UzQpwndu
+### [POSTMAN Documentation](https://documenter.getpostman.com/view/19965228/UzQpwndu)
